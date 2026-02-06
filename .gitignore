@@ -1,0 +1,7 @@
+# Binários
+*.pt
+*.pth
+*.h5
+
+# Sistema Windows
+Thumbs.db
